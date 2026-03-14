@@ -1,0 +1,30 @@
+/* ============================================================
+   PS RENTAL — SHARED DESIGN TOKENS
+   Dipakai oleh customer pages via <style> inline
+   ============================================================ */
+
+/* Customer: Cyber Blue */
+:root {
+    --glow:       #00d4ff;
+    --blue-mid:   #0066cc;
+    --bg-base:    #04101e;
+    --bg-card:    #06152a;
+    --bg-panel:   #081e36;
+    --border-dim: #0c3060;
+    --border-hi:  #1a6dcc;
+    --text-main:  #b8dcff;
+    --text-dim:   #3a6a96;
+}
+
+/* Admin: Dark Navy Professional */
+:root.admin-theme {
+    --ad-bg:        #0b1120;
+    --ad-sidebar:   #0d1526;
+    --ad-card:      #111d30;
+    --ad-border:    #1a2d4a;
+    --ad-accent:    #2563eb;
+    --ad-accent-hi: #3b82f6;
+    --ad-text:      #cbd5e1;
+    --ad-text-dim:  #475569;
+    --ad-text-head: #f1f5f9;
+}
