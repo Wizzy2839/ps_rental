@@ -4,7 +4,7 @@
 <!--                        BANNER                             -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a2040,100:00d4ff&height=200&section=header&text=PS%20RENTAL%20SYSTEM&fontSize=48&fontColor=00d4ff&fontAlignY=38&desc=Cyber%20Dark%20UI%20%7C%20PHP%20%2B%20MySQL&descAlignY=58&descSize=18&descColor=5a8ab0" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a2040,100:00d4ff&height=220&section=header&text=PS%20RENTAL%20SYSTEM&fontSize=48&fontColor=00d4ff&fontAlignY=38&desc=by%20Muhammad%20Andy%20%7C%20PHP%20%2B%20MySQL%20%7C%20Cyber%20Dark%20UI&descAlignY=60&descSize=17&descColor=5a8ab0" width="100%"/>
 
 <!-- Badges -->
 ![PHP](https://img.shields.io/badge/PHP-8.0+-777BB4?style=for-the-badge&logo=php&logoColor=white)
@@ -12,6 +12,7 @@
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-CDN-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Active-00d4ff?style=for-the-badge)
+![Author](https://img.shields.io/badge/Author-Muhammad%20Andy-ff6b6b?style=for-the-badge&logo=github&logoColor=white)
 
 <br/>
 
@@ -396,8 +397,19 @@ EXP Gained   =  floor(grand_total / 1000)
 
 <div align="center">
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:0a2040,100:0d1117&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:0a2040,100:0d1117&height=160&section=footer&text=by%20Muhammad%20Andy&fontSize=28&fontColor=00d4ff&fontAlignY=65&desc=PS%20Rental%20System%20%7C%20PHP%20%2B%20MySQL&descSize=14&descColor=5a8ab0&descAlignY=82)
 
-**PS Rental System** — Built with PHP + MySQL · MIT License
+<br/>
+
+![Author](https://img.shields.io/badge/Author-Muhammad%20Andy-00d4ff?style=for-the-badge&logo=github&logoColor=white)
+![Made with](https://img.shields.io/badge/Made%20with-PHP%20%2B%20MySQL-777BB4?style=for-the-badge&logo=php&logoColor=white)
+
+<br/>
+
+> *"Setiap Rp 1.000 yang disewa, adalah 1 EXP menuju Diamond."*
+
+<br/>
+
+**© 2025 Muhammad Andy** · PS Rental System · MIT License
 
 </div>
